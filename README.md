@@ -14,8 +14,6 @@ npm install awaitqueue
 
 ## Usage
 
-In ESM:
-
 ```ts
 import {
   AwaitQueue,
@@ -25,19 +23,6 @@ import {
   AwaitQueueStoppedError,
   AwaitQueueRemovedTaskError,
 } from 'awaitqueue';
-```
-
-Using CommonJS:
-
-```ts
-const {
-  AwaitQueue,
-  AwaitQueuePushOptions,
-  AwaitQueueTask,
-  AwaitQueueTaskDump,
-  AwaitQueueStoppedError,
-  AwaitQueueRemovedTaskError,
-} = require('awaitqueue');
 ```
 
 ## Types
@@ -106,7 +91,7 @@ async push<T>(task: AwaitQueueTask<T>, name?: string, options?: AwaitQueuePushOp
 
 Accepts a task as argument and enqueues it after pending tasks. Once processed, the `push()` method resolves (or rejects) with the result (or error) returned by the given task.
 
-- `@param task`: Asynchronous or asynchronous function.
+- `@param task`: Synchronous or asynchronous function.
 - `@param name`: Optional task name.
 - `@param.options`: Options.
 
@@ -146,7 +131,7 @@ Custom `Error` derived class used to reject pending tasks once `awaitQueue.remov
 
 ## Usage examples
 
-See the [unit tests](src/tests/test.ts).
+See the [unit tests](src/test/test.ts).
 
 ## Author
 

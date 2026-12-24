@@ -1,10 +1,13 @@
-import { Logger } from './Logger';
+import { Logger } from './Logger.js';
 import type {
 	AwaitQueuePushOptions,
 	AwaitQueueTask,
 	AwaitQueueTaskDump,
-} from './types';
-import { AwaitQueueStoppedError, AwaitQueueRemovedTaskError } from './errors';
+} from './types.js';
+import {
+	AwaitQueueStoppedError,
+	AwaitQueueRemovedTaskError,
+} from './errors.js';
 
 const logger = new Logger('AwaitQueue');
 
@@ -24,6 +27,7 @@ type PendingTask<T> = {
 
 export class AwaitQueue {
 	// Queue of pending tasks (map of PendingTasks indexed by id).
+	// eslint-disable-next-line @typescript-eslint/no-explicit-any
 	private readonly pendingTasks: Map<number, PendingTask<any>> = new Map();
 	// Incrementing PendingTask id.
 	private nextTaskId = 0;

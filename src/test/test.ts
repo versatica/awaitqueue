@@ -3,7 +3,7 @@ import {
 	AwaitQueue,
 	AwaitQueueStoppedError,
 	AwaitQueueRemovedTaskError,
-} from '../';
+} from '../index.js';
 
 test('tasks run sequentially', async () => {
 	const awaitQueue = new AwaitQueue();

@@ -1,7 +1,10 @@
-export { AwaitQueue } from './AwaitQueue';
-export { AwaitQueueStoppedError, AwaitQueueRemovedTaskError } from './errors';
+export { AwaitQueue } from './AwaitQueue.js';
+export {
+	AwaitQueueStoppedError,
+	AwaitQueueRemovedTaskError,
+} from './errors.js';
 export type {
 	AwaitQueuePushOptions,
 	AwaitQueueTask,
 	AwaitQueueTaskDump,
-} from './types';
+} from './types.js';
