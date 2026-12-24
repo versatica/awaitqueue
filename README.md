@@ -2,6 +2,7 @@
 
 [![][npm-shield-awaitqueue]][npm-awaitqueue]
 [![][github-actions-shield-awaitqueue]][github-actions-awaitqueue]
+[![][github-actions-shield-awaitqueue-npm-publish]][github-actions-awaitqueue-npm-publish]
 [![][opencollective-shield-mediasoup]][opencollective-mediasoup]
 
 TypeScript utility to enqueue asynchronous tasks and run them sequentially one after another. For Node.js and the browser.
@@ -145,5 +146,7 @@ See the [unit tests](src/test/test.ts).
 [npm-awaitqueue]: https://npmjs.org/package/awaitqueue
 [github-actions-shield-awaitqueue]: https://github.com/versatica/awaitqueue/actions/workflows/awaitqueue.yaml/badge.svg?branch=master
 [github-actions-awaitqueue]: https://github.com/versatica/awaitqueue/actions/workflows/awaitqueue.yaml?query=branch%3Amaster
+[github-actions-shield-awaitqueue-npm-publish]: https://github.com/versatica/awaitqueue/actions/workflows/awaitqueue-npm-publish.yaml/badge.svg
+[github-actions-awaitqueue-npm-publish]: https://github.com/versatica/awaitqueue/actions/workflows/awaitqueue-npm-publish.yaml
 [opencollective-shield-mediasoup]: https://img.shields.io/opencollective/all/mediasoup.svg
 [opencollective-mediasoup]: https://opencollective.com/mediasoup/
